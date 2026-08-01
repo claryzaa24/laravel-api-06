@@ -8,4 +8,11 @@ use Illuminate\Support\Facades\Route;
 //     return $request->user();
 // })->middleware('auth:sanctum');
 
-Route::get('/product', [ProductController::class, 'index'])->name('product');
+// Route::get('/product', [ProductController::class, 'index'])->name('product');
+
+Route::get('/product', [ProductController::class, 'index'])->name('product.index');
+Route::post('/product', [ProductController::class, 'store'])->name('product.store');
+Route::put('/product/{product}', [ProductController::class, 'update'])->name('product.update');
+// Route::delete('/product/{id}', [ProductController::class, 'destroy'])->name('product.destroy');
+
+
