@@ -13,6 +13,12 @@ class Product extends Model
         'name',
         'description',
         'price',
-        'stock'
+        'stock',
+        'id_kategori',
     ];
+
+    public function kategori()
+    {
+        return $this->belongsTo(kategori::class, 'id_kategori', 'id');
+    }
 }

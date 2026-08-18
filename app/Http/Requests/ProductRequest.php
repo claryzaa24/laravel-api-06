@@ -20,7 +20,8 @@ class ProductRequest extends FormRequest
             'name' => 'required|string|max:100',
             'description' => 'nullable|string',
             'price' => 'required|numeric',
-            'stock' => 'required|integer|min:0'
+            'stock' => 'required|integer|min:0',
+            'id_kategori' => 'required|exists:kategoris,id',
         ];
     }
 }
